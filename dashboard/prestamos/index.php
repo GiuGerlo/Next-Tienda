@@ -22,11 +22,17 @@ $additional_css = '
     <link rel="stylesheet" href="https://cdn.datatables.net/responsive/2.5.0/css/responsive.bootstrap5.min.css">
     <!-- SweetAlert CSS -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
-    <!-- CSS personalizado para préstamos -->
-    <link rel="stylesheet" href="../../assets/css/prestamos.css">
-    <!-- CSS para notificaciones -->
-    <link rel="stylesheet" href="../../assets/css/notificaciones.css">
 ';
+
+// CSS personalizado solo si el archivo existe
+if (file_exists('../../assets/css/prestamos.css')) {
+    $additional_css .= '<link rel="stylesheet" href="../../assets/css/prestamos.css">';
+}
+
+// CSS para notificaciones solo si existe
+if (file_exists('../../assets/css/notificaciones.css')) {
+    $additional_css .= '<link rel="stylesheet" href="../../assets/css/notificaciones.css">';
+}
 
 // Incluir header
 include '../../includes/header.php';

@@ -22,9 +22,12 @@ $additional_css = '
     <link rel="stylesheet" href="https://cdn.datatables.net/responsive/2.5.0/css/responsive.bootstrap5.min.css">
     <!-- SweetAlert CSS -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
-    <!-- CSS personalizado para ventas -->
-    <link rel="stylesheet" href="../../assets/css/ventas.css">
 ';
+
+// CSS personalizado solo si el archivo existe
+if (file_exists('../../assets/css/ventas.css')) {
+    $additional_css .= '<link rel="stylesheet" href="../../assets/css/ventas.css">';
+}
 
 // Incluir header
 include '../../includes/header.php';

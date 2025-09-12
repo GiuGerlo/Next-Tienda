@@ -16,9 +16,14 @@ if (!isset($user)) {
 $base_path = '';
 $current_dir = dirname($_SERVER['SCRIPT_NAME']);
 
-// Si estamos en un subdirectorio del dashboard (como ventas/, prestamos/, usuarios/)
-if (strpos($current_dir, '/dashboard/') !== false && substr_count($current_dir, '/') > 2) {
-    $base_path = '../../';
+// Lógica simplificada para rutas
+if (strpos($_SERVER['REQUEST_URI'], '/dashboard/') !== false) {
+    $path_parts = explode('/dashboard/', $_SERVER['REQUEST_URI']);
+    if (isset($path_parts[1]) && !empty($path_parts[1]) && $path_parts[1] !== '/') {
+        $base_path = '../../';
+    } else {
+        $base_path = '../';
+    }
 } else {
     $base_path = '../';
 }
@@ -40,7 +45,9 @@ try {
     }
 } catch (Exception $e) {
     // Si hay error, mantener el tema por defecto
-    error_log("Error al obtener configuración del tema: " . $e->getMessage());
+    $tema_sistema = 'light';
+    // Comentar el error_log para producción
+    // error_log("Error al obtener configuración del tema: " . $e->getMessage());
 }
 ?>
 <!DOCTYPE html>
