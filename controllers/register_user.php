@@ -8,8 +8,18 @@
 // Configuración de headers para respuesta JSON
 header('Content-Type: application/json; charset=utf-8');
 
-// Iniciar sesión
+// Iniciar sesión y verificar autenticación (solo usuarios logueados pueden registrar)
 session_start();
+require_once 'auth.php';
+
+if (!isAuthenticated()) {
+    http_response_code(401);
+    echo json_encode([
+        'success' => false,
+        'message' => 'No autorizado. Por favor inicia sesión.'
+    ]);
+    exit();
+}
 
 try {
     // Verificar que sea una petición POST

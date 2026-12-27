@@ -276,7 +276,7 @@ Este proyecto es desarrollado como solución comercial personalizada. El código
   
   **💬 Estamos abiertos a nuevos proyectos y colaboraciones**
   
-  [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:https://github.com/GiuGerlo)
+  [![GitHub](https://img.shields.io/badge/GitHub-GiuGerlo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GiuGerlo)
   [![Website](https://img.shields.io/badge/Website-Visit-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white)](https://giulianogerlo.vercel.app/)
 
 </div>

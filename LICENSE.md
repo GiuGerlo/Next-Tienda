@@ -65,7 +65,7 @@ Este sistema ha sido desarrollado como una solución comercial personalizada par
 Para uso comercial del código o desarrollo de sistemas similares, contacta con nosotros para obtener una licencia comercial apropiada.
 
 #### 📞 Contacto para Licencias Comerciales:
-- **Email**: https://github.com/GiuGerlo
+- **GitHub**: [@GiuGerlo](https://github.com/GiuGerlo)
 - **Website**: [giulianogerlo.vercel.app](https://giulianogerlo.vercel.app/)
 - **Consultas**: Disponemos de diferentes modalidades de licenciamiento
 
@@ -147,8 +147,8 @@ Apreciamos (pero no requerimos) menciones en:
 
 ### 🆘 Preguntas sobre la Licencia
 Para consultas específicas sobre esta licencia:
-- **Email Legal**: https://github.com/GiuGerlo
-- **Email General**: https://github.com/GiuGerlo
+- **GitHub**: [@GiuGerlo](https://github.com/GiuGerlo)
+- **Portfolio**: [giulianogerlo.vercel.app](https://giulianogerlo.vercel.app/)
 
 ### 🤝 Oportunidades de Colaboración
 - **Desarrollo Conjunto**: Proyectos colaborativos

@@ -258,7 +258,7 @@ Describe las pruebas realizadas
 
 - **📧 Issues**: Para bugs y features
 - **💬 Discussions**: Para preguntas generales
-- **📧 Email**: https://github.com/GiuGerlo para temas privados
+- **🌐 Portfolio**: [giulianogerlo.vercel.app](https://giulianogerlo.vercel.app/) para temas privados
 
 ### 🕒 Tiempos de Respuesta
 
@@ -315,7 +315,7 @@ Todos los contribuidores son reconocidos en:
 
 ¿Tienes preguntas sobre cómo contribuir?
 
-- 📧 **Email**: https://github.com/GiuGerlo
+- 🐙 **GitHub**: [@GiuGerlo](https://github.com/GiuGerlo)
 - 🌐 **Website**: [giulianogerlo.vercel.app](https://giulianogerlo.vercel.app/)
 
 ---

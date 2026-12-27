@@ -70,8 +70,7 @@ if (!hash_equals($_SESSION['csrf_token'], $_POST['csrf_token'])) {
 ### 📧 Contacto de Seguridad
 Para reportar vulnerabilidades de seguridad, por favor contacta:
 
-- **Email Seguro**: https://github.com/GiuGerlo
-- **PGP Key**: [Disponible bajo solicitud]
+- **GitHub Private Vulnerability Reporting**: [Report a vulnerability](https://github.com/GiuGerlo/Next-Tienda/security/advisories/new)
 - **Respuesta**: 24-48 horas para acknowledgment inicial
 
 ### 📋 Información a Incluir en el Reporte
@@ -289,11 +288,11 @@ Reconocemos a los investigadores de seguridad que reportan vulnerabilidades resp
 ## 📞 Contacto
 
 ### 🆘 Emergencias de Seguridad
-- **Email 24/7**: https://github.com/GiuGerlo
+- **Reporte privado**: [Report a vulnerability](https://github.com/GiuGerlo/Next-Tienda/security/advisories/new)
 - **Teléfono**: [Disponible para clientes enterprise]
 
 ### 📧 Consultas Generales
-- **Email**: https://github.com/GiuGerlo
+- **Reporte privado**: [Report a vulnerability](https://github.com/GiuGerlo/Next-Tienda/security/advisories/new)
 - **Response Time**: 24-48 horas laborales
 
 ---
